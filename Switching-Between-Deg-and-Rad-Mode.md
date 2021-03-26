@@ -1,0 +1,1 @@
+To switch between degree and radian mode, tap DEG or RAD at the top left corner.
